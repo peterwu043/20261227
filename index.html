@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的自我介紹</title>
+<style>
+  /* 顏色：想換風格，改這裡就行 */
+  :root { --bg:#eef4f2; --text:#17312c; --accent:#0f766e; color-scheme: light; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#10201d; --text:#e3efec; --accent:#5eead4; color-scheme: dark; }
+  }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font-family:"PingFang TC","Microsoft JhengHei",sans-serif; line-height:1.8; }
+  main { max-width:36rem; margin:0 auto; padding:3rem 1.5rem; }
+  h1 { font-size:2.8rem; line-height:1.2; margin:0; }
+  h2 { color:var(--accent); margin-top:2.5rem; border-bottom:2px solid var(--accent); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>你好，我是張小明</h1>
+  <p>一句話介紹自己：例如「喜歡攝影的大學生」。</p>
+
+  <h2>關於我</h2>
+  <p>寫兩三句：你來自哪裡、現在在做什麼、對什麼感興趣。</p>
+
+  <h2>我的愛好</h2>
+  <ul>
+    <li>攝影</li>
+    <li>旅行</li>
+    <li>做飯</li>
+  </ul>
+
+  <h2>我的經歷</h2>
+  <p>2024 年至今：某某大學 / 某某公司</p>
+
+  <h2>聯絡我</h2>
+  <p>電子郵件：<a href="mailto:you@example.com">you@example.com</a></p>
+</main>
+</body>
+</html>
